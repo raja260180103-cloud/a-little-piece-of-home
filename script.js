@@ -53,3 +53,20 @@ document.addEventListener("DOMContentLoaded", function () {
         });
     });
 });
+function toggleMusic() {
+    const music = document.getElementById("background-music");
+    const button = document.getElementById("music-toggle");
+
+    if (!music) return;
+
+    if (music.paused) {
+        music.play().then(function () {
+            button.textContent = "Ⅱ Pause Music";
+        }).catch(function () {
+            alert("Musik belum bisa diputar. Coba tekan tombol sekali lagi.");
+        });
+    } else {
+        music.pause();
+        button.textContent = "▶ Play Music";
+    }
+}
