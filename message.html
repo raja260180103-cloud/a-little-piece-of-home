@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seberapa Kenal Kamu?</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="welcome">
+        <div class="card">
+
+            <p class="subtitle">SEDIKIT TENTANG AKU</p>
+
+            <h1>Seberapa Kenal<br>Kamu Sama Aku?</h1>
+
+            <p class="description">
+                Coba jawab pertanyaan-pertanyaan ini.
+                Aku penasaran seberapa jauh kamu mengenalku.
+            </p>
+
+            <form id="message-form">
+
+                <label>Namamu siapa?</label>
+                <input type="text" name="nama" placeholder="Tulis namamu di sini..." required>
+
+                <label>1. Coba tebak, makanan apa yang paling aku suka?</label>
+                <textarea name="makanan" required></textarea>
+
+                <label>2. Kalau minuman, kira-kira aku paling suka apa?</label>
+                <textarea name="minuman" required></textarea>
+
+                <label>3. Ada yang tahu nggak warna kesukaanku apa?</label>
+                <textarea name="warna" required></textarea>
+
+                <label>4. Siapa sih artis yang paling aku gemari?</label>
+                <textarea name="artis" required></textarea>
+
+                <label>5. Lagu apa yang menurut kamu paling menggambarkan diriku?</label>
+                <textarea name="lagu" required></textarea>
+
+                <label>6. Kebiasaan apa yang sering aku lakuin tanpa sadar?</label>
+                <textarea name="kebiasaan" required></textarea>
+
+                <label>7. Dari semua tempat di sekolah, kira-kira tempat mana yang paling aku suka?</label>
+                <textarea name="tempat" required></textarea>
+
+                <label>8. Apa sesuatu yang kalau kamu lihat, dengar, atau temui bisa langsung bikin kamu ingat sama aku?</label>
+                <textarea name="pengingat" required></textarea>
+
+                <label>9. Kalau aku berubah jadi sebuah barang, menurut kamu aku bakal jadi barang apa? Terus, kenapa milih itu?</label>
+                <textarea name="barang" required></textarea>
+
+                <h2>Sepucuk Surat Untukku</h2>
+
+                <p class="description">
+                    Kalau ada sesuatu yang ingin kamu sampaikan,
+                    tulis saja semuanya di sini.
+                </p>
+
+                <textarea name="surat" placeholder="Tulis pesanmu di sini..." rows="6"></textarea>
+
+                <button type="submit">Kirim Pesan</button>
+</form>
+
+        </div>
+    </main>
+<audio id="background-music" src="music.mp3" loop></audio>
+<script src="script.js"></script>
+</body>
+</html>

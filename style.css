@@ -1,0 +1,149 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: linear-gradient(135deg, #51463D, #302923);
+    color: #302820;
+}
+
+.welcome {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+}
+
+.card {
+    background: #B9A58E;
+    max-width: 600px;
+    width: 100%;
+    padding: 70px 40px;
+    text-align: center;
+    border: 1px solid #927E68;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.35);
+}
+
+.subtitle {
+    font-size: 12px;
+    letter-spacing: 4px;
+    color: #75634F;
+    margin-bottom: 35px;
+}
+
+h1 {
+    font-family: 'Inter', sans-serif;
+    font-size: 46px;
+    font-weight: 700;
+    letter-spacing: -1.5px;
+    line-height: 1.2;
+    color: #302820;
+    margin-bottom: 25px;
+}
+
+.description {
+    font-size: 15px;
+    line-height: 2;
+    color: #514438;
+    margin-bottom: 35px;
+}
+
+button {
+    background: #3B3029;
+    color: #E5D7C5;
+    border: 1px solid #3B3029;
+    padding: 15px 30px;
+    cursor: pointer;
+    font-family: Georgia, serif;
+    font-size: 13px;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #B9A58E;
+    color: #302820;
+}
+
+.footer {
+    margin-top: 40px;
+    font-size: 11px;
+    color: #75634F;
+    letter-spacing: 1px;
+}
+
+form {
+    text-align: left;
+    margin-top: 35px;
+}
+
+form label {
+    display: block;
+    font-size: 14px;
+    color: #302820;
+    margin-top: 25px;
+    margin-bottom: 10px;
+    line-height: 1.6;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #927E68;
+    background: #A38F78;
+    font-family: Georgia, serif;
+    font-size: 14px;
+    color: #302820;
+    outline: none;
+}
+
+form textarea {
+    min-height: 80px;
+    resize: vertical;
+}
+
+form input:focus,
+form textarea:focus {
+    border-color: #3B3029;
+}
+
+form h2 {
+    text-align: center;
+    margin-top: 50px;
+    margin-bottom: 20px;
+    font-size: 25px;
+}
+
+form button {
+    width: 100%;
+    margin-top: 25px;
+}
+
+.letter-content {
+    text-align: left;
+    margin-top: 40px;
+}
+
+.letter-content p {
+    font-size: 14px;
+    line-height: 2;
+    color: #514438;
+    margin-bottom: 22px;
+}
+
+.letter-content p:first-child {
+    font-size: 18px;
+    font-weight: bold;
+    color: #302820;
+}
+
+.letter-content p:last-child {
+    text-align: right;
+    margin-top: 30px;
+    color: #75634F;
+}
